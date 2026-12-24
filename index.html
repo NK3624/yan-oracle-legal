@@ -47,6 +47,14 @@
   td:first-child{color:var(--muted);width:42%}
   .badge{display:inline-block;background:var(--hair);color:var(--muted);font-size:12px;padding:4px 10px;border-radius:10px;margin:28px 0 4px}
   .divider{height:1px;background:var(--hair);margin:40px 0}
+  .policy-card{background:var(--card);border:2px solid var(--green);border-radius:18px;padding:20px 22px;margin:0 0 22px}
+  .policy-card h2{margin:0 0 6px;font-size:19px;color:var(--ink)}
+  .policy-card p{margin:0 0 14px}
+  .policy-links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+  .policy-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--green-deep);color:var(--on-green);font-weight:700;text-decoration:none;font-size:16px}
+  .policy-btn.ghost{background:transparent;color:var(--green);border:1.5px solid var(--green)}
+  .policy-btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+  .policy-card .policy-en{margin:0;font-size:14px}
   footer{color:var(--muted);font-size:12px;margin-top:48px;text-align:center;line-height:1.8}
 </style>
 </head>
@@ -58,6 +66,17 @@
     <div class="brand">ญาณ · YĀN<small>ไพ่ทำนายดวง · Oracle cards</small></div>
     <nav class="nav" aria-label="หน้าอื่น"><a href="#en" lang="en">English</a><a href="privacy.html">นโยบายความเป็นส่วนตัว</a></nav>
   </header>
+
+  <!-- Policy card (2026-12-24): the app's "full policy" link opens this page until build 23 links privacy.html directly -->
+  <section class="policy-card" aria-labelledby="policy-card-title">
+    <h2 id="policy-card-title">นโยบายความเป็นส่วนตัวและข้อมูลของคุณ</h2>
+    <p>มาจากแอป ญาณ? อ่านนโยบายฉบับเต็มหรือขอลบบัญชีได้ที่นี่</p>
+    <div class="policy-links">
+      <a class="policy-btn" href="privacy.html">อ่านนโยบายความเป็นส่วนตัว</a>
+      <a class="policy-btn ghost" href="delete-account.html">การลบบัญชี</a>
+    </div>
+    <p class="policy-en" lang="en"><a href="privacy.html#en">Privacy policy</a> · <a href="delete-account.html#en">Delete your account</a></p>
+  </section>
 
   <!-- ============================= THAI ============================= -->
   <section class="hero" id="th">
